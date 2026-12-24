@@ -1,0 +1,6 @@
+__pycache__/
+# 日志和导出结果不进仓库
+*.jsonl
+*.jsonl.zst
+*.json
+*.csv
